@@ -3,7 +3,7 @@
  "package": "FlightRadarAPI",
  "version": "1.0.0",
  "title": "مكتبة flightradarapi للغة APL",
- "description": "مكتبة FlightRadarAPI للغة APL. كلمات عربية للغة APL تلف حزمة FlightRadarAPI.",
+ "description": "متابعة الرحلات الجوية عبر FlightRadar24 بأسماء عربية: حدود المجال الجوي ونقاطه.",
  "entry": "flightradarapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
